@@ -1,0 +1,6 @@
+shiny>=0.2
+shinywidgets
+pandas
+altair
+vega_datasets
+notebook

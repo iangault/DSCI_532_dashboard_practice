@@ -1,0 +1,14 @@
+name: dsci_532_dashboard
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - nodejs
+  - pip:
+    - shiny>=0.2
+    - shinywidgets
+    - pandas
+    - altair
+    - vega_datasets
+    - notebook
