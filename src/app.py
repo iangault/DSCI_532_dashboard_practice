@@ -27,7 +27,7 @@ iris = pd.read_csv(
 # The server will later "fill" those output containers using matching IDs.
 app_ui = ui.page_fluid(
     # Title/header area
-    ui.h2("Simple Shiny Dashboard (Python)"),
+    ui.h2("Simple Shiny Dashboard hello (Python)"),
     # A row of two "cards" (like a dashboard)
     ui.layout_columns(
         # ---- Card 1: Controls (inputs) ----
